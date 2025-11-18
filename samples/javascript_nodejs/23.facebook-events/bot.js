@@ -126,6 +126,8 @@ function processFacebookPayload(channelData) {
  * @param {Object} postback JSON object for postback payload.
  */
 function onFacebookPostback(postback) {
+    // Log the postback for debugging purposes
+    console.log('Facebook PostBack received:', JSON.stringify(postback));
     // TODO: Your postBack handling logic here...
 }
 
@@ -136,6 +138,8 @@ function onFacebookPostback(postback) {
  * @param {Object} optin JSON object for postback payload.
  */
 function onFacebookOptin(optin) {
+    // Log the optin event for debugging purposes
+    console.log('Facebook Optin received:', JSON.stringify(optin));
     // TODO: Your optin handling logic here...
 }
 
@@ -146,6 +150,8 @@ function onFacebookOptin(optin) {
  * @param {Object} quickReply JSON object for postback payload.
  */
 function onFacebookQuickReply(quickReply) {
+    // Log the quick reply for debugging purposes
+    console.log('Facebook Quick Reply received:', JSON.stringify(quickReply));
     // TODO: Your QuickReply handling logic here...
 }
 
